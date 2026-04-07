@@ -1,0 +1,9 @@
+<h2>Place Order</h2>
+
+<input placeholder="Name" [(ngModel)]="order.customerName"><br>
+<input placeholder="Email" [(ngModel)]="order.email"><br>
+<input type="number" placeholder="Product ID" [(ngModel)]="order.productId"><br>
+<input type="number" placeholder="Quantity" [(ngModel)]="order.quantity"><br>
+<input type="number" placeholder="Amount" [(ngModel)]="order.amount"><br>
+
+<button (click)="submit()">Order</button>

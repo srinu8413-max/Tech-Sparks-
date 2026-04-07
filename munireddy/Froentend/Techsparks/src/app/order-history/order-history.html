@@ -1,0 +1,17 @@
+<h2>Order History</h2>
+
+<table border="1">
+  <tr>
+    <th>Name</th>
+    <th>Email</th>
+    <th>Amount</th>
+    <th>Date</th>
+  </tr>
+
+  <tr *ngFor="let o of orders">
+    <td>{{o.customerName}}</td>
+    <td>{{o.email}}</td>
+    <td>{{o.amount}}</td>
+    <td>{{o.orderDate}}</td>
+  </tr>
+</table>
